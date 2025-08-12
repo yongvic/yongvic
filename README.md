@@ -1,1 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Bricolage+Grotesque&size=42&pause=1000&color=F71D47&background=E6F9FF00&center=true&vCenter=true&width=435&lines=Hello+I'm+Young+Vic;Designer+UX%2FUI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Bricolage+Grotesque&size=42&pause=1000&color=06C5F7&background=E6F9FF00&center=true&vCenter=true&width=435&lines=Hello+I'm+Young+Vic;Designer+UX%2FUI)](https://git.io/typing-svg)
